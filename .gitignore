@@ -24,3 +24,7 @@ dist/
 
 # Secrets never belong here
 .env
+
+# Testset results (local only)
+testset/results/*/*
+!testset/results/*/.gitkeep
