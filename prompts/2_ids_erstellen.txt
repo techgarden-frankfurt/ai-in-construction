@@ -1,0 +1,1 @@
+Erstelle eine IDS-Datei testset/wand_und_raum.ids mit zwei Anforderungen: 1. Jede IfcWall hat im Pset_WallCommon die Eigenschaften IsExternal und LoadBearing. 2. Jeder IfcSpace hat einen Namen, der nicht "<Raumnummer>" ist. Zeig mir nur die Datei und erkläre jede Anforderung in einem Satz. Prüfe noch nichts.
