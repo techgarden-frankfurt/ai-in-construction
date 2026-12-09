@@ -12,6 +12,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.6"]
 ids = ["ifctester>=0.8.4"]
+plots = ["matplotlib>=3.8"]
 
 [build-system]
 requires = ["setuptools>=69"]
