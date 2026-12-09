@@ -1,0 +1,3 @@
+Unsere Anforderung: Jede Wand hat eine Angabe, ob sie tragend ist und ob sie außen liegt.
+
+Schreibe ein kurzes Python-Skript mit IfcOpenShell, das models/tuwien_custom.ifc gegen diese Anforderung prüft und alle Bauteile auflistet, die sie nicht erfüllen. Gib das Ergebnis als Tabelle aus. Erkläre mir jeden Schritt des Skripts in einem Satz, bevor du es ausführst, und sag mir, welche Annahmen du triffst.

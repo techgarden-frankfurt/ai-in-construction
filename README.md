@@ -15,6 +15,7 @@ the same questions with a script and with an AI model, and compare what each one
 | [`tasks/`](tasks/) | Tasks, in preparation: `a_data_quality`, `b_geometry_issues`, `c_quantities` |
 | [`solutions/`](solutions/) | Reference solutions for the tasks, in preparation |
 | [`results/`](results/) | Generated output (CSV); not committed |
+| [`testset/`](testset/) | Testset to compare Weg 1 (AI alone) and Weg 3 (AI writes a script) against expected values set by a person; `compare.py` counts the results |
 
 ## The models
 

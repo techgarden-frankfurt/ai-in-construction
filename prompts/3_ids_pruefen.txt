@@ -1,0 +1,1 @@
+Prüfe jetzt models/tuwien_custom.ifc mit testset/wand_und_raum.ids und ifctester. Speichere das Prüfskript als testset/run_ids.py, erzeuge einen HTML-Bericht nach testset/results/ids_bericht.html und zeig mir, wie viele Wände und Räume die Anforderungen nicht erfüllen.
