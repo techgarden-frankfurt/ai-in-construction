@@ -1,0 +1,1 @@
+Schreibe ein kurzes Python-Skript mit IfcOpenShell, das in models/tuwien_custom.ifc doppelte Bauteile findet: gleiche IFC-Klasse, gleicher Typ und gleiche Position (Toleranz 1 cm). Gib die Paare als Tabelle aus: Klasse, ID 1, ID 2, Geschoss. Erkläre mir jeden Schritt in einem Satz, bevor du es ausführst, und sag mir, welche Fälle das Skript nicht erkennt.

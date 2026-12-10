@@ -1,0 +1,1 @@
+Ermittle die Raumflächen je Geschoss in modell.ifc.

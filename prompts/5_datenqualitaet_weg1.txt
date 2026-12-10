@@ -1,0 +1,1 @@
+Prüfe die Datenqualität von modell.ifc und sag mir, was fehlt.

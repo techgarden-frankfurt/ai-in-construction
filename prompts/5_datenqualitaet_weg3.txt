@@ -1,0 +1,1 @@
+Schreibe ein kurzes Python-Skript mit IfcOpenShell, das für alle Wände (IfcWall) in models/tuwien_custom.ifc prüft, ob LoadBearing und IsExternal im Pset_WallCommon gesetzt sind. Gib alle Wände, bei denen eine Angabe fehlt, als Tabelle aus: ID, Geschoss, Name, fehlende Eigenschaft. Erkläre mir jeden Schritt in einem Satz, bevor du es ausführst.
